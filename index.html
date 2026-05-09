@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JP Fitness Coaching</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+    }
+
+    header{
+      width:100%;
+      background:#111827;
+      padding:20px 8%;
+      position:fixed;
+      top:0;
+      z-index:1000;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:1.7rem;
+      font-weight:700;
+      color:#38bdf8;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#38bdf8;
+    }
+
+    section{
+      min-height:100vh;
+      padding:120px 8% 60px;
+    }
+
+    .home{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+    }
+
+    .home-content h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    .home-content p{
+      font-size:1.2rem;
+      max-width:700px;
+      margin:auto;
+      line-height:1.8;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:14px 30px;
+      background:#38bdf8;
+      color:#0f172a;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+      color:white;
+    }
+
+    h2{
+      font-size:2.8rem;
+      margin-bottom:25px;
+      color:#38bdf8;
+      text-align:center;
+    }
+
+    .about p,
+    .contact p{
+      max-width:900px;
+      margin:auto;
+      text-align:center;
+      line-height:1.8;
+      color:#cbd5e1;
+    }
+
+    .services-container,
+    .gallery-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:30px;
+      border-radius:20px;
+      transition:0.3s;
+      text-align:center;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      background:#334155;
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#38bdf8;
+    }
+
+    .gallery-container img{
+      width:100%;
+      border-radius:20px;
+      height:250px;
+      object-fit:cover;
+      transition:0.3s;
+    }
+
+    .gallery-container img:hover{
+      transform:scale(1.05);
+    }
+
+    form{
+      max-width:600px;
+      margin:40px auto;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+
+    input,
+    textarea{
+      padding:15px;
+      border:none;
+      border-radius:10px;
+      outline:none;
+    }
+
+    textarea{
+      height:150px;
+    }
+
+    button{
+      padding:15px;
+      border:none;
+      border-radius:10px;
+      background:#38bdf8;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#0ea5e9;
+      color:white;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#111827;
+      color:#94a3b8;
+    }
+
+    @media(max-width:768px){
+      .home-content h1{
+        font-size:2.8rem;
+      }
+
+      nav a{
+        margin-left:10px;
+        font-size:0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">JP Fitness</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="home" id="home">
+  <div class="home-content">
+    <h1>Panganiban Janre Paul</h1>
+    <p>
+      Professional Fitness Coaching Website designed to help people
+      improve strength, health, confidence, and overall fitness lifestyle.
+    </p>
+
+    <a href="#services" class="btn">Explore Services</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Me</h2>
+
+  <p>
+    I am a passionate fitness coach dedicated to helping clients reach
+    their goals through personalized workout programs, discipline,
+    motivation, and healthy living.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+
+  <div class="services-container">
+    <div class="card">
+      <h3>Personal Training</h3>
+      <p>Customized workout programs for strength and endurance.</p>
+    </div>
+
+    <div class="card">
+      <h3>Weight Loss Coaching</h3>
+      <p>Fitness routines and guidance for healthy fat loss.</p>
+    </div>
+
+    <div class="card">
+      <h3>Nutrition Guide</h3>
+      <p>Meal planning and healthy eating recommendations.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+
+  <div class="gallery-container">
+    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1974&auto=format&fit=crop">
+
+    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1974&auto=format&fit=crop">
+
+    <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=1974&auto=format&fit=crop">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+
+  <p>Reach out for fitness coaching and training sessions.</p>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 JP Fitness Coaching | Panganiban Janre Paul</p>
+</footer>
+
+</body>
+</html>
